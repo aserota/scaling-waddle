@@ -1,0 +1,24 @@
+{
+  "8477073871": {
+    "premium": false,
+    "uses": 25,
+    "last_reset": "2026-04-18",
+    "invited": 0,
+    "settings": {
+      "len": 7,
+      "sym": "letters",
+      "style": "vcvc"
+    }
+  },
+  "1710719223": {
+    "premium": true,
+    "uses": 0,
+    "last_reset": "2026-04-18",
+    "invited": 0,
+    "settings": {
+      "len": 5,
+      "sym": "both",
+      "style": "random"
+    }
+  }
+}
